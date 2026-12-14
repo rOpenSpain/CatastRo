@@ -126,6 +126,38 @@
 <span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span><span class="va">result</span><span class="op">)</span></span></code></pre></div>
+<table style="width:100%;" class="table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 38%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 38%">
+</colgroup>
+<thead><tr class="header">
+<th style="text-align: left;">refcat</th>
+<th style="text-align: left;">address</th>
+<th style="text-align: left;">pc.pc1</th>
+<th style="text-align: left;">pc.pc2</th>
+<th style="text-align: right;">geo.xcen</th>
+<th style="text-align: right;">geo.ycen</th>
+<th style="text-align: left;">geo.srs</th>
+<th style="text-align: left;">ldt</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td style="text-align: left;">13077A01800039</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+<td style="text-align: left;">13077A0</td>
+<td style="text-align: left;">1800039</td>
+<td style="text-align: right;">-3.456242</td>
+<td style="text-align: right;">38.61966</td>
+<td style="text-align: left;">EPSG:4230</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+</tr></tbody>
+</table>
 <p>This function accepts the following values for the <code>srs</code> argument:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">catr_srs_values</span><span class="op">)</span></span>
@@ -209,7 +241,74 @@
 <span>  srs <span class="op">=</span> <span class="st">"4230"</span></span>
 <span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-</section><section class="level2"><h2 id="geocoding-a-cadastral-reference">Geocoding a cadastral reference<a class="anchor" aria-label="anchor" href="#geocoding-a-cadastral-reference"></a>
+<table style="width:100%;" class="table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 3%">
+<col style="width: 4%">
+<col style="width: 6%">
+<col style="width: 21%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 5%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 21%">
+<col style="width: 2%">
+</colgroup>
+<thead><tr class="header">
+<th style="text-align: right;">geo.xcen</th>
+<th style="text-align: right;">geo.ycen</th>
+<th style="text-align: left;">geo.srs</th>
+<th style="text-align: left;">refcat</th>
+<th style="text-align: left;">address</th>
+<th style="text-align: left;">cmun_ine</th>
+<th style="text-align: left;">pc.pc1</th>
+<th style="text-align: left;">pc.pc2</th>
+<th style="text-align: left;">dt.loine.cp</th>
+<th style="text-align: left;">dt.loine.cm</th>
+<th style="text-align: left;">dt.lourb.dir.cv</th>
+<th style="text-align: left;">dt.lourb.dir.pnp</th>
+<th style="text-align: left;">ldt</th>
+<th style="text-align: left;">dis</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">-5.663408</td>
+<td style="text-align: right;">40.96002</td>
+<td style="text-align: left;">EPSG:4230</td>
+<td style="text-align: left;">5877501TL7357F</td>
+<td style="text-align: left;">AV REYES DE ESPAÑA 1 SALAMANCA (SALAMANCA)</td>
+<td style="text-align: left;">37274</td>
+<td style="text-align: left;">5877501</td>
+<td style="text-align: left;">TL7357F</td>
+<td style="text-align: left;">37</td>
+<td style="text-align: left;">274</td>
+<td style="text-align: left;">643</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">AV REYES DE ESPAÑA 1 SALAMANCA (SALAMANCA)</td>
+<td style="text-align: left;">21.81</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">-5.663408</td>
+<td style="text-align: right;">40.96002</td>
+<td style="text-align: left;">EPSG:4230</td>
+<td style="text-align: left;">5778706TL7357H</td>
+<td style="text-align: left;">AV REYES DE ESPAÑA 2 N2-4 SALAMANCA (SALAMANCA)</td>
+<td style="text-align: left;">37274</td>
+<td style="text-align: left;">5778706</td>
+<td style="text-align: left;">TL7357H</td>
+<td style="text-align: left;">37</td>
+<td style="text-align: left;">274</td>
+<td style="text-align: left;">643</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">AV REYES DE ESPAÑA 2 N2-4 SALAMANCA (SALAMANCA)</td>
+<td style="text-align: left;">23.18</td>
+</tr>
+</tbody>
+</table></section><section class="level2"><h2 id="geocoding-a-cadastral-reference">Geocoding a cadastral reference<a class="anchor" aria-label="anchor" href="#geocoding-a-cadastral-reference"></a>
 </h2>
 <p>For geocoding, <code><a href="../reference/catr_ovc_get_cpmrc.html">catr_ovc_get_cpmrc()</a></code> accepts a 14-character cadastral parcel reference (<code>rc</code>) and returns its centroid coordinates as <code>xcoord</code> and <code>ycoord</code> in the specified <code>srs</code>, together with the address. Optional <code>province</code> and <code>municipality</code> values can narrow the search. <code>province</code> is required when <code>municipality</code> is provided.</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
@@ -220,6 +319,44 @@
 <span>  municipality <span class="op">=</span> <span class="st">"SANTA CRUZ DE MUDELA"</span></span>
 <span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+<table style="width:100%;" class="table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 34%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 6%">
+<col style="width: 5%">
+<col style="width: 3%">
+<col style="width: 34%">
+</colgroup>
+<thead><tr class="header">
+<th style="text-align: right;">xcoord</th>
+<th style="text-align: right;">ycoord</th>
+<th style="text-align: left;">refcat</th>
+<th style="text-align: left;">address</th>
+<th style="text-align: left;">pc.pc1</th>
+<th style="text-align: left;">pc.pc2</th>
+<th style="text-align: left;">geo.xcen</th>
+<th style="text-align: left;">geo.ycen</th>
+<th style="text-align: left;">geo.srs</th>
+<th style="text-align: left;">ldt</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td style="text-align: right;">-3.456242</td>
+<td style="text-align: right;">38.61966</td>
+<td style="text-align: left;">13077A01800039</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+<td style="text-align: left;">13077A0</td>
+<td style="text-align: left;">1800039</td>
+<td style="text-align: left;">-3.45624183836806</td>
+<td style="text-align: left;">38.6196566583596</td>
+<td style="text-align: left;">EPSG:4230</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+</tr></tbody>
+</table>
 <p>The following query shows that <code>municipality</code> alone is not sufficient to narrow the search:</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/catr_ovc_get_cpmrc.html">catr_ovc_get_cpmrc</a></span><span class="op">(</span></span>
@@ -227,15 +364,60 @@
 <span>  municipality <span class="op">=</span> <span class="st">"SANTA CRUZ DE MUDELA"</span></span>
 <span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span><span class="op">)</span></span>
-<span><span class="co">#&gt; ✖ The request could not be completed.</span></span>
-<span><span class="co">#&gt; ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Failure when receiving data from the peer [ovc.catastro.meh.es]: Recv failure: Connection was reset</span></span>
-<span><span class="co">#&gt; Returning `NULL` because the request failed.</span></span></code></pre></div>
+<span><span class="co">#&gt; ✖ OVC service error 11: LA PROVINCIA ES OBLIGATORIA</span></span></code></pre></div>
+<table class="table">
+<thead><tr class="header">
+<th style="text-align: left;">refcat</th>
+<th style="text-align: left;">geo.srs</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td style="text-align: left;">13077A01800039</td>
+<td style="text-align: left;">EPSG:4326</td>
+</tr></tbody>
+</table>
 <p>You can also query by providing only <code>rc</code>:</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Query using only the cadastral reference.</span></span>
 <span><span class="fu"><a href="../reference/catr_ovc_get_cpmrc.html">catr_ovc_get_cpmrc</a></span><span class="op">(</span>rc <span class="op">=</span> <span class="st">"13077A01800039"</span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu">knitr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-</section><script id="quarto-html-after-body" type="application/javascript">
+<table style="width:100%;" class="table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 34%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 6%">
+<col style="width: 5%">
+<col style="width: 3%">
+<col style="width: 34%">
+</colgroup>
+<thead><tr class="header">
+<th style="text-align: right;">xcoord</th>
+<th style="text-align: right;">ycoord</th>
+<th style="text-align: left;">refcat</th>
+<th style="text-align: left;">address</th>
+<th style="text-align: left;">pc.pc1</th>
+<th style="text-align: left;">pc.pc2</th>
+<th style="text-align: left;">geo.xcen</th>
+<th style="text-align: left;">geo.ycen</th>
+<th style="text-align: left;">geo.srs</th>
+<th style="text-align: left;">ldt</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td style="text-align: right;">-3.457532</td>
+<td style="text-align: right;">38.61843</td>
+<td style="text-align: left;">13077A01800039</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+<td style="text-align: left;">13077A0</td>
+<td style="text-align: left;">1800039</td>
+<td style="text-align: left;">-3.45753233627867</td>
+<td style="text-align: left;">38.6184314024661</td>
+<td style="text-align: left;">EPSG:4326</td>
+<td style="text-align: left;">DS DISEMINADO Polígono 18 Parcela 39 000100200VH67C EL TIRADERO. SANTA CRUZ DE MUDELA (CIUDAD REAL)</td>
+</tr></tbody>
+</table></section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
