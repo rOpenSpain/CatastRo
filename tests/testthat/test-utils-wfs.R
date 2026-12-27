@@ -83,6 +83,9 @@ test_that("wfs_read_bbox_query() reads and transforms local WFS results", {
 
   expect_s3_class(out, "sf")
   expect_equal(sf::st_crs(out)$epsg, 25829)
+
+  out <- catr_wfs_get_address_bbox(sf::st_sf(geometry = bbox), srs = 25830)
+  expect_equal(sf::st_crs(out), sf::st_crs(bbox))
 })
 
 test_that("wfs_read_bbox_query() returns NULL when downloads fail", {
@@ -222,6 +225,29 @@ test_that("inspire_wfs_get() reports WFS service exceptions", {
     "WFS query returned an exception"
   )
   expect_null(s)
+})
+
+test_that("inspire_wfs_get() reports and removes namespaced exceptions", {
+  file <- withr::local_tempfile(
+    fileext = ".gml",
+    lines = c(
+      "<?xml version='1.0'?>",
+      rep("<!-- metadata -->", 20),
+      "<ows:ExceptionReport xmlns:ows='http://www.opengis.net/ows/1.1'>",
+      "  <ows:Exception>",
+      "    <ows:ExceptionText>Invalid layer</ows:ExceptionText>",
+      "  </ows:Exception>",
+      "</ows:ExceptionReport>"
+    )
+  )
+  local_mocked_bindings(download_url = function(...) file)
+
+  expect_message(
+    out <- inspire_wfs_get(query = list(request = "getfeature")),
+    "Invalid layer"
+  )
+  expect_null(out)
+  expect_false(file.exists(file))
 })
 
 test_that("inspire_wfs_get() rejects invalid query lists", {

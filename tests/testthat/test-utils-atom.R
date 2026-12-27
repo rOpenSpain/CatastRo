@@ -1,3 +1,21 @@
+test_that("ATOM downloads return NULL when the territorial index fails", {
+  index <- function(...) {
+    data.frame(territorial_office = "Segovia", munic = "40146-MELQUE")
+  }
+  local_mocked_bindings(
+    catr_atom_get_address_db_all = index,
+    catr_atom_get_buildings_db_all = index,
+    catr_atom_get_parcels_db_all = index,
+    catr_atom_get_address_db_to = function(...) NULL,
+    catr_atom_get_buildings_db_to = function(...) NULL,
+    catr_atom_get_parcels_db_to = function(...) NULL
+  )
+
+  expect_null(catr_atom_get_address("MELQUE"))
+  expect_null(catr_atom_get_buildings("MELQUE"))
+  expect_null(catr_atom_get_parcels("MELQUE"))
+})
+
 test_that("catr_read_atom() preserves each entry update date", {
   feed <- withr::local_tempfile(
     lines = c(

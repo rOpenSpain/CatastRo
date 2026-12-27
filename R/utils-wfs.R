@@ -122,33 +122,43 @@ inspire_wfs_get <- function(
     return(NULL)
   }
 
-  # Check the results.
-  top20lines <- readLines(file_local, n = 20, warn = FALSE)
-
-  if (!any(grepl("<Exception", top20lines, fixed = TRUE))) {
+  err <- wfs_exception_report(file_local)
+  if (is.null(err)) {
     return(file_local)
   }
 
-  # Handle non-GML responses.
-  xml_file <- gsub("gml$", "xml", file_local)
-  file.copy(file_local, xml_file)
-
-  err <- xml2::read_xml(xml_file, encoding = "UTF-8")
-  msg <- unlist(xml2::as_list(err)["ExceptionReport"], use.names = FALSE) # nolint
+  unlink(file_local)
 
   cli::cli_alert_danger(c(
     "The WFS query returned an exception for {.url {url}}:",
-    "{.val {msg}}"
+    "{.val {trimws(xml2::xml_text(err))}}"
   ))
 
-  # Clean temporary files.
-  unlink(list.files(
-    tempdir(),
-    recursive = TRUE,
-    pattern = id,
-    full.names = TRUE
-  ))
   NULL
+}
+
+wfs_exception_report <- function(path) {
+  # Avoid loading large GML collections into memory just to check the root.
+  con <- file(path, "rb")
+  on.exit(close(con))
+  repeat {
+    line <- readLines(con, n = 1, warn = FALSE)
+    if (!length(line)) {
+      return(NULL)
+    }
+    if (
+      grepl("<([[:alnum:]_.-]+:)?ExceptionReport\\b", line, useBytes = TRUE)
+    ) {
+      report <- xml2::read_xml(path)
+      if (xml2::xml_name(report) == "ExceptionReport") {
+        return(report)
+      }
+      return(NULL)
+    }
+    if (grepl("<[[:alpha:]_]", line, useBytes = TRUE)) {
+      return(NULL)
+    }
+  }
 }
 
 #' Validate an optional WFS SRS value
@@ -218,7 +228,7 @@ wfs_read_bbox_query <- function(
   out <- read_geo_file_sf(file_local)
   unlink(file_local)
 
-  if (is.null(srs)) {
+  if (inherits(x, "sf") || inherits(x, "sfc")) {
     srs <- sf::st_crs(x)
   }
   sf::st_transform(out, srs)

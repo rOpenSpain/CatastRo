@@ -76,6 +76,10 @@ catr_atom_get_parcels <- function(
     cache_dir = cache_dir,
     verbose = FALSE
   )
+  if (is.null(municurls)) {
+    return(NULL)
+  }
+
   api_entry <- catr_atom_get_munic_url(municurls, tb$munic)
 
   file_local <- download_url(
