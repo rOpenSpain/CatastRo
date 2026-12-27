@@ -99,19 +99,9 @@ Query ATOM INSPIRE services:
 ``` r
 # \donttest{
 catr_atom_get_buildings_db_all()
-#> # A tibble: 7,611 × 4
-#>    territorial_office             url                  munic date               
-#>    <chr>                          <chr>                <chr> <dttm>             
-#>  1 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  2 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  3 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  4 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  5 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  6 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  7 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  8 Territorial office 02 Albacete http://www.catastro… 0200… 2026-08-21 00:00:00
-#>  9 Territorial office 02 Albacete http://www.catastro… 0201… 2026-08-21 00:00:00
-#> 10 Territorial office 02 Albacete http://www.catastro… 0201… 2026-08-21 00:00:00
-#> # ℹ 7,601 more rows
+#> ✖ The download request could not be completed.
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [www.catastro.hacienda.gob.es]: Failed to connect to www.catastro.hacienda.gob.es port 443 after 134523 ms: Could not connect to server
+#> Returning `NULL` because the download failed.
+#> NULL
 # }
 ```

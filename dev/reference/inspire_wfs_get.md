@@ -81,6 +81,9 @@ file_local <- inspire_wfs_get(
     SRSNAME = "EPSG:25830"
   )
 )
+#> ✖ The download request could not be completed.
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [inspire.navarra.es]: Failed to connect to inspire.navarra.es port 443 after 136601 ms: Could not connect to server
+#> Returning `NULL` because the download failed.
 
 if (!is.null(file_local)) {
   pamp <- sf::read_sf(file_local)
