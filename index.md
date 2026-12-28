@@ -168,7 +168,7 @@ A single function queries this service: `catr_wms_get_layer()`.
 Review the service [terms of
 use](https://www.catastro.hacienda.gob.es/webinspire/documentos/Licencia.pdf).
 
-## Examples
+## Usage
 
 These examples highlight some features of **CatastRo**:
 
@@ -251,6 +251,14 @@ catr_set_cache_dir("./path/to/location")
 When a cache directory is configured, **CatastRo** reuses downloaded
 files, which speeds up repeated queries.
 
+## Contributing
+
+See the [source code and issue
+tracker](https://github.com/ropenspain/CatastRo/) on **GitHub** and the
+[contributing
+guide](https://ropenspain.github.io/CatastRo/CONTRIBUTING.html) before
+proposing changes.
+
 ## Citation
 
 <p>
@@ -272,11 +280,6 @@ A **BibTeX** entry for **LaTeX** users is:
       url = {https://ropenspain.github.io/CatastRo/},
       abstract = {Access public spatial data from the Spanish Catastro through its Infrastructure for Spatial Information in Europe (INSPIRE) and related web services. Retrieve parcel, building, address and map image data and convert between property reference codes and coordinates.},
     }
-
-## Contributing
-
-See the [source code and issue
-tracker](https://github.com/ropenspain/CatastRo/) on **GitHub**.
 
 [^1]: The package
     [**CatastRoNav**](https://ropenspain.github.io/CatastRoNav/)

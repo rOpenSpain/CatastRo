@@ -180,7 +180,7 @@ A single function queries this service: `catr_wms_get_layer()`.
 Review the service [terms of
 use](https://www.catastro.hacienda.gob.es/webinspire/documentos/Licencia.pdf).
 
-## Examples
+## Usage
 
 These examples highlight some features of **CatastRo**:
 
@@ -263,6 +263,13 @@ catr_set_cache_dir("./path/to/location")
 When a cache directory is configured, **CatastRo** reuses downloaded files,
 which speeds up repeated queries.
 
+## Contributing
+
+See the [source code and issue
+tracker](https://github.com/ropenspain/CatastRo/) on **GitHub** and the
+[contributing guide](https://ropenspain.github.io/CatastRo/CONTRIBUTING.html)
+before proposing changes.
+
 ## Citation
 
 ```{r}
@@ -278,11 +285,6 @@ A **BibTeX** entry for **LaTeX** users is:
 #| comment: ''
 toBibtex(citation("CatastRo"))
 ```
-
-## Contributing
-
-See the [source code and issue tracker](https://github.com/ropenspain/CatastRo/)
-on **GitHub**.
 
 [^1]: The package [**CatastRoNav**](https://ropenspain.github.io/CatastRoNav/)
     provides access to the Cadastre of Navarre, with similar functionality to
