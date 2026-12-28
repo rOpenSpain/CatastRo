@@ -2,7 +2,7 @@
 
 ## CatastRo (development version)
 
-- Minimum required **R** version is now 4.2.0.
+- The minimum required **R** version is now 4.2.0.
 - [`catr_atom_get_address()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_atom_get_address.md),
   [`catr_atom_get_buildings()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_atom_get_buildings.md)
   and
@@ -151,13 +151,13 @@ CRAN release: 2024-04-12
 
 CRAN release: 2024-01-18
 
+- Update documentation and tests.
 - [`catr_atom_get_address()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_atom_get_address.md)
   also returns the names of the streets (layer `"ThoroughfareName"` of
   the `*.gml` file). The new fields are named with the prefix
   `tfname_*`.
 - Add a helper function for detecting `cache_dir`:
   [`catr_detect_cache_dir()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_set_cache_dir.md).
-- Update documentation and tests.
 
 ## CatastRo 0.2.3
 
@@ -172,11 +172,11 @@ CRAN release: 2023-01-08
 CRAN release: 2022-05-27
 
 - Add **tidyterra** to `Suggests`.
+- [`catr_clear_cache()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_clear_cache.md)
+  now has `config = FALSE` as the default.
 - [`catr_get_code_from_coords()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_get_code_from_coords.md)
   now handles `sfc` objects
   ([\#26](https://github.com/rOpenSpain/CatastRo/issues/26)).
-- [`catr_clear_cache()`](https://ropenspain.github.io/CatastRo/dev/reference/catr_clear_cache.md)
-  now has `config = FALSE` as the default.
 
 ## CatastRo 0.2.1
 

@@ -82,7 +82,7 @@ file_local <- inspire_wfs_get(
   )
 )
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [inspire.navarra.es]: Failed to connect to inspire.navarra.es port 443 after 136677 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [inspire.navarra.es]: Failed to connect to inspire.navarra.es port 443 after 136605 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 
 if (!is.null(file_local)) {

@@ -52,7 +52,7 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="catastro-development-version">CatastRo (development version)<a class="anchor" aria-label="anchor" href="#catastro-development-version"></a></h2>
-<ul><li>Minimum required <strong>R</strong> version is now 4.2.0.</li>
+<ul><li>The minimum required <strong>R</strong> version is now 4.2.0.</li>
 <li>
 <code><a href="../reference/catr_atom_get_address.html">catr_atom_get_address()</a></code>, <code><a href="../reference/catr_atom_get_buildings.html">catr_atom_get_buildings()</a></code> and <code><a href="../reference/catr_atom_get_parcels.html">catr_atom_get_parcels()</a></code> now return <code>NULL</code> when the territorial office index download fails.</li>
 <li>
@@ -149,10 +149,10 @@
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.3.0" id="catastro-030">CatastRo 0.3.0<a class="anchor" aria-label="anchor" href="#catastro-030"></a></h2><p class="text-muted">CRAN release: 2024-01-18</p>
-<ul><li>
+<ul><li>Update documentation and tests.</li>
+<li>
 <code><a href="../reference/catr_atom_get_address.html">catr_atom_get_address()</a></code> also returns the names of the streets (layer <code>"ThoroughfareName"</code> of the <code>*.gml</code> file). The new fields are named with the prefix <code>tfname_*</code>.</li>
 <li>Add a helper function for detecting <code>cache_dir</code>: <code><a href="../reference/catr_set_cache_dir.html">catr_detect_cache_dir()</a></code>.</li>
-<li>Update documentation and tests.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.2.3" id="catastro-023">CatastRo 0.2.3<a class="anchor" aria-label="anchor" href="#catastro-023"></a></h2><p class="text-muted">CRAN release: 2023-01-08</p>
@@ -164,9 +164,9 @@
 <h2 class="pkg-version" data-toc-text="0.2.2" id="catastro-022">CatastRo 0.2.2<a class="anchor" aria-label="anchor" href="#catastro-022"></a></h2><p class="text-muted">CRAN release: 2022-05-27</p>
 <ul><li>Add <strong>tidyterra</strong> to <code>Suggests</code>.</li>
 <li>
-<code><a href="../reference/catr_get_code_from_coords.html">catr_get_code_from_coords()</a></code> now handles <code>sfc</code> objects (<a href="https://github.com/rOpenSpain/CatastRo/issues/26" class="external-link">#26</a>).</li>
-<li>
 <code><a href="../reference/catr_clear_cache.html">catr_clear_cache()</a></code> now has <code>config = FALSE</code> as the default.</li>
+<li>
+<code><a href="../reference/catr_get_code_from_coords.html">catr_get_code_from_coords()</a></code> now handles <code>sfc</code> objects (<a href="https://github.com/rOpenSpain/CatastRo/issues/26" class="external-link">#26</a>).</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.2.1" id="catastro-021">CatastRo 0.2.1<a class="anchor" aria-label="anchor" href="#catastro-021"></a></h2><p class="text-muted">CRAN release: 2022-03-08</p>
