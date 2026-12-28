@@ -100,7 +100,7 @@ Query ATOM INSPIRE services:
 # \donttest{
 catr_atom_get_buildings_db_all()
 #> ✖ The download request could not be completed.
-#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [www.catastro.hacienda.gob.es]: Failed to connect to www.catastro.hacienda.gob.es port 443 after 134437 ms: Could not connect to server
+#> ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Timeout was reached [www.catastro.hacienda.gob.es]: Failed to connect to www.catastro.hacienda.gob.es port 443 after 134560 ms: Could not connect to server
 #> Returning `NULL` because the download failed.
 #> NULL
 # }
