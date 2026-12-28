@@ -55,5 +55,5 @@ Copyright: Cadastral data © Dirección General del Catastro.  See
 Encoding: UTF-8
 LazyData: true
 X-schema.org-isPartOf: https://ropenspain.es/
-X-schema.org-keywords: api, catastro, cran, maps, r, r-package, ropenspain,
-    rstats, spain, spatial
+X-schema.org-keywords: api, catastro, cran, maps, r, r-package,
+    ropenspain, rstats, spain, spatial

@@ -250,6 +250,17 @@ test_that("inspire_wfs_get() reports and removes namespaced exceptions", {
   expect_false(file.exists(file))
 })
 
+test_that("wfs_exception_report() ignores files without a root exception", {
+  no_tags <- withr::local_tempfile(fileext = ".gml", lines = "Plain text")
+  expect_null(wfs_exception_report(no_tags))
+
+  nested <- withr::local_tempfile(
+    fileext = ".gml",
+    lines = "<Results><ExceptionReport/></Results>"
+  )
+  expect_null(wfs_exception_report(nested))
+})
+
 test_that("inspire_wfs_get() rejects invalid query lists", {
   expect_snapshot(
     error = TRUE,

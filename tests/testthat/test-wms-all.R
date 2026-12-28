@@ -79,6 +79,36 @@ test_that("catr_wms_get_layer() returns map tiles for supported layers", {
   expect_null(state$calls[[4]]$options$srs)
 })
 
+test_that("catr_wms_get_layer() maps each layer to its WMS name", {
+  local_mocked_bindings(catr_esp_get_tiles = function(type, ...) type)
+
+  cdir <- withr::local_tempdir(pattern = "testthat_ex")
+  layers <- c(
+    building = "Catastro.Building",
+    buildingpart = "Catastro.BuildingPart",
+    parcel = "Catastro.CadastralParcel",
+    zoning = "Catastro.CadastralZoning",
+    address = "Catastro.Address",
+    admboundary = "Catastro.AdministrativeBoundary",
+    admunit = "Catastro.AdministrativeUnit"
+  )
+
+  types <- vapply(
+    names(layers),
+    function(what) {
+      catr_wms_get_layer(
+        c(760926, 4019259, 761155, 4019366),
+        srs = 25829,
+        what = what,
+        cache_dir = cdir
+      )
+    },
+    character(1)
+  )
+
+  expect_identical(types, layers)
+})
+
 test_that("catr_wms_get_layer() can call the real API", {
   skip_on_cran()
   skip_if_offline()
