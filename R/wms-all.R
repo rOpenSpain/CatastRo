@@ -4,18 +4,6 @@
 #' Retrieve georeferenced map images from the Spanish Cadastre WMS service.
 #' This function wraps [mapSpain::esp_get_tiles()].
 #'
-#' @param what WMS layer to download. See **Layers and styles**.
-#' @param styles Style to apply to the selected WMS layer. See
-#'   **Layers and styles**.
-#' @inheritParams catr_wfs_get_address_bbox
-#' @inheritParams catr_atom_get_address_db_all
-#' @inheritParams mapSpain::esp_get_tiles
-#' @inheritDotParams mapSpain::esp_get_tiles res:mask
-#'
-#' @returns
-#' A [`SpatRaster`][terra::rast] with three RGB or four RGBA layers. See
-#' [terra::RGB()].
-#'
 #' @section Bounding box:
 #' When `x` is a numeric vector, make sure that `srs` matches the coordinate
 #' values. When `x` is an [`sf`][sf::st_sf] object, the `srs` value is
@@ -57,6 +45,18 @@
 #' ```
 #' for complete layer and style information.
 #'
+#' @param what WMS layer to download. See **Layers and styles**.
+#' @param styles Style to apply to the selected WMS layer. See
+#'   **Layers and styles**.
+#' @inheritParams catr_wfs_get_address_bbox
+#' @inheritParams catr_atom_get_address_db_all
+#' @inheritParams mapSpain::esp_get_tiles
+#' @inheritDotParams mapSpain::esp_get_tiles res:mask
+#'
+#' @returns
+#' A [`SpatRaster`][terra::rast] with three RGB or four RGBA layers. See
+#' [terra::RGB()].
+#'
 #' @seealso
 #' - [catr_wfs_get_address_bbox()], [catr_wfs_get_buildings_bbox()] and
 #'   [catr_wfs_get_parcels_bbox()] retrieve vector geometries that can define
@@ -67,8 +67,9 @@
 #'   rasters.
 #'
 #' @concept wms_services
-#' @export
+#'
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example() && requireNamespace("ggplot2", quietly = TRUE)
 #' \donttest{

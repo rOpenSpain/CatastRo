@@ -36,8 +36,9 @@
 #' @family cadastral_references
 #' @family ovc_services
 #' @concept ovccoordenadas_services
-#' @export
+#'
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{

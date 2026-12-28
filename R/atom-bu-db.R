@@ -16,8 +16,8 @@
 #' @family buildings
 #' @family atom_services
 #' @rdname catr_atom_get_buildings_db
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{

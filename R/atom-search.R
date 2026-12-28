@@ -18,8 +18,8 @@
 #'
 #' @family search_tools
 #' @family atom_services
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{

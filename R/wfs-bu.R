@@ -22,8 +22,8 @@
 #' @family buildings
 #' @family wfs_services
 #' @rdname catr_wfs_get_buildings
-#' @export
 #' @encoding UTF-8
+#' @export
 catr_wfs_get_buildings_bbox <- function(
   x,
   what = c("building", "buildingpart", "other"),

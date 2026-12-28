@@ -13,20 +13,6 @@
 #' to a small configuration file under
 #' `tools::R_user_dir("CatastRo", "config")`.
 #'
-#' @param cache_dir Path to a cache directory. If `NULL` or `FALSE`, the
-#'   function stores cached files in a temporary directory. See
-#'   [base::tempdir()].
-#' @param install Logical. Whether to store the path locally for use in future
-#'   sessions. Defaults to `FALSE`.
-#' @param overwrite Logical. Whether to overwrite an existing
-#'   `CATASTROESP_CACHE_DIR` value already present on your machine.
-#' @param verbose Logical. Whether to display informational messages.
-#'
-#' @returns
-#' `catr_set_cache_dir()` returns a [character][base::character] string
-#'   containing the cache
-#' directory path, invisibly. This function is called for its side effects.
-#'
 #' @section Caching strategies:
 #'
 #' Source files are cached after download. \CRANpkg{CatastRo} implements the
@@ -49,6 +35,20 @@
 #' `cache_dir`. Use `verbose = TRUE` to inspect the API query
 #' and [catr_detect_cache_dir()] to identify your cache path.
 #'
+#' @param cache_dir Path to a cache directory. If `NULL` or `FALSE`, the
+#'   function stores cached files in a temporary directory. See
+#'   [base::tempdir()].
+#' @param install Logical. Whether to store the path locally for use in future
+#'   sessions. Defaults to `FALSE`.
+#' @param overwrite Logical. Whether to overwrite an existing
+#'   `CATASTROESP_CACHE_DIR` value already present on your machine.
+#' @param verbose Logical. Whether to display informational messages.
+#'
+#' @returns
+#' `catr_set_cache_dir()` returns a [character][base::character] string
+#'   containing the cache
+#' directory path, invisibly. This function is called for its side effects.
+#'
 #' @note
 #'
 #' In \CRANpkg{CatastRo} >= 1.0.0, the location of the configuration file has
@@ -62,8 +62,8 @@
 #'
 #' @family cache_utilities
 #' @rdname catr_set_cache_dir
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #'
@@ -220,8 +220,8 @@ catr_detect_cache_dir <- function() {
 #'
 #' @family cache_utilities
 #' @rdname catr_clear_cache
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #'

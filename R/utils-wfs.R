@@ -23,8 +23,8 @@
 #'
 #' @family wfs_services
 #' @rdname inspire_wfs_get
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' # Access the Cadastre of Navarre.

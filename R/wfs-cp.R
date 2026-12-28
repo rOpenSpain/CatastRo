@@ -7,11 +7,6 @@
 #' - By bounding box: `catr_wfs_get_parcels_bbox()` retrieves objects included
 #'   in the provided bounding box. See **Bounding box**.
 #'
-#' @inheritParams catr_wfs_get_address_bbox
-#' @inheritParams catr_atom_get_parcels
-#'
-#' @inherit catr_wfs_get_address_bbox return
-#'
 #' @section API limits:
 #' The API service has the following limits:
 #'
@@ -22,14 +17,19 @@
 #'
 #' @inherit catr_wfs_get_address_bbox references
 #'
+#' @inheritParams catr_wfs_get_address_bbox
+#' @inheritParams catr_atom_get_parcels
+#'
+#' @inherit catr_wfs_get_address_bbox return
+#'
 #' @seealso
 #' `r wfs_map_seealso()`
 #'
 #' @family parcels
 #' @family wfs_services
 #' @rdname catr_wfs_get_parcels
-#' @export
 #' @encoding UTF-8
+#' @export
 catr_wfs_get_parcels_bbox <- function(
   x,
   what = c("parcel", "zoning"),

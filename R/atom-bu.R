@@ -15,8 +15,8 @@
 #'
 #' @family buildings
 #' @family atom_services
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example() && requireNamespace("ggplot2", quietly = TRUE)
 #' \donttest{

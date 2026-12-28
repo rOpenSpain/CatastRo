@@ -6,20 +6,6 @@
 #' - By bounding box: `catr_wfs_get_address_bbox()` retrieves objects included
 #'   in the provided bounding box. See **Bounding box**.
 #'
-#' @param x Input defining the query area. See **Bounding box**. It can be:
-#' - A numeric vector of length 4 with the coordinates that define
-#'   the bounding box: `c(xmin, ymin, xmax, ymax)`.
-#' - An [`sf`][sf::st_sf] or [`sfc`][sf::st_sfc] object from \CRANpkg{sf}.
-#' @param srs SRS/CRS to use in the query. To see allowed values, use
-#'   [catr_srs_values], specifically the `wfs_service` column. See
-#'   **Bounding box**.
-#' @param rc Cadastral reference to retrieve.
-#' @inheritParams catr_set_cache_dir
-#'
-#' @returns An [`sf`][sf::st_sf] object. Returns [`NULL`][base::NULL] if the
-#'   data cannot be
-#'   retrieved.
-#'
 #' @section API limits:
 #' The API service is limited to a bounding box of 4 km2 and a maximum of 5,000
 #' elements.
@@ -35,6 +21,20 @@
 #'
 #' The result uses the SRS of the input spatial object or the `srs` value
 #' provided with a numeric vector.
+#'
+#' @param x Input defining the query area. See **Bounding box**. It can be:
+#' - A numeric vector of length 4 with the coordinates that define
+#'   the bounding box: `c(xmin, ymin, xmax, ymax)`.
+#' - An [`sf`][sf::st_sf] or [`sfc`][sf::st_sfc] object from \CRANpkg{sf}.
+#' @param srs SRS/CRS to use in the query. To see allowed values, use
+#'   [catr_srs_values], specifically the `wfs_service` column. See
+#'   **Bounding box**.
+#' @param rc Cadastral reference to retrieve.
+#' @inheritParams catr_set_cache_dir
+#'
+#' @returns An [`sf`][sf::st_sf] object. Returns [`NULL`][base::NULL] if the
+#'   data cannot be
+#'   retrieved.
 #'
 #' @references
 #' ```{r, echo=FALSE, comment="", results="asis"}
@@ -54,8 +54,8 @@
 #' @family addresses
 #' @family wfs_services
 #' @rdname catr_wfs_get_address
-#' @export
 #' @encoding UTF-8
+#' @export
 catr_wfs_get_address_bbox <- function(x, srs = NULL, verbose = FALSE) {
   # Validate arguments.
   x <- validate_non_empty_arg(x)

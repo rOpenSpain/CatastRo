@@ -1,6 +1,6 @@
 # CatastRo (development version)
 
-- Minimum required **R** version is now 4.2.0.
+- The minimum required **R** version is now 4.2.0.
 - `catr_atom_get_address()`, `catr_atom_get_buildings()` and `catr_atom_get_parcels()` now return `NULL` when the territorial office index download fails.
 - `catr_wfs_get_address_bbox()`, `catr_wfs_get_buildings_bbox()` and `catr_wfs_get_parcels_bbox()` now preserve the coordinate reference system of spatial inputs even when `srs` is supplied.
 - `inspire_wfs_get()` now reports WFS exceptions with XML namespace prefixes and removes the failed response from the cache.
@@ -92,9 +92,9 @@ performance and maintainability. Data retrieval functions return tidy objects
 
 # CatastRo 0.3.0
 
+- Update documentation and tests.
 - `catr_atom_get_address()` also returns the names of the streets (layer `"ThoroughfareName"` of the `*.gml` file). The new fields are named with the prefix `tfname_*`.
 - Add a helper function for detecting `cache_dir`: `catr_detect_cache_dir()`.
-- Update documentation and tests.
 
 # CatastRo 0.2.3
 
@@ -104,8 +104,8 @@ performance and maintainability. Data retrieval functions return tidy objects
 # CatastRo 0.2.2
 
 - Add **tidyterra** to `Suggests`.
-- `catr_get_code_from_coords()` now handles `sfc` objects (#26).
 - `catr_clear_cache()` now has `config = FALSE` as the default.
+- `catr_get_code_from_coords()` now handles `sfc` objects (#26).
 
 # CatastRo 0.2.1
 

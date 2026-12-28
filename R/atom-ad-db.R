@@ -36,8 +36,8 @@
 #' @family addresses
 #' @family atom_services
 #' @rdname catr_atom_get_address_db
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{

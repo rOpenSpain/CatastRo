@@ -21,8 +21,9 @@
 #' @family search_tools
 #' @family ovc_services
 #' @concept ovccallejero_services
-#' @export
+#'
 #' @encoding UTF-8
+#' @export
 #'
 #' @examplesIf run_example()
 #' \donttest{
