@@ -114,28 +114,28 @@ Manage the local cache:
 # Caution! This modifies your current state
 # \dontrun{
 my_cache <- catr_detect_cache_dir()
-#> ℹ /tmp/RtmpjNQwxJ/CatastRo
+#> ℹ /tmp/RtmpZQsyyw/CatastRo
 
 # Set an example cache
 ex <- file.path(tempdir(), "example", "cachenew")
 catr_set_cache_dir(ex)
-#> ℹ CatastRo cache directory is /tmp/RtmpjNQwxJ/example/cachenew.
+#> ℹ CatastRo cache directory is /tmp/RtmpZQsyyw/example/cachenew.
 #> ℹ To reuse this cache directory in future sessions, set `install` to `TRUE`.
 
 catr_detect_cache_dir()
-#> ℹ /tmp/RtmpjNQwxJ/example/cachenew
-#> [1] "/tmp/RtmpjNQwxJ/example/cachenew"
+#> ℹ /tmp/RtmpZQsyyw/example/cachenew
+#> [1] "/tmp/RtmpZQsyyw/example/cachenew"
 
 # Restore initial cache
 catr_set_cache_dir(my_cache)
-#> ℹ CatastRo cache directory is /tmp/RtmpjNQwxJ/CatastRo.
+#> ℹ CatastRo cache directory is /tmp/RtmpZQsyyw/CatastRo.
 #> ℹ To reuse this cache directory in future sessions, set `install` to `TRUE`.
 identical(my_cache, catr_detect_cache_dir())
-#> ℹ /tmp/RtmpjNQwxJ/CatastRo
+#> ℹ /tmp/RtmpZQsyyw/CatastRo
 #> [1] TRUE
 # }
 
 catr_detect_cache_dir()
-#> ℹ /tmp/RtmpjNQwxJ/CatastRo
-#> [1] "/tmp/RtmpjNQwxJ/CatastRo"
+#> ℹ /tmp/RtmpZQsyyw/CatastRo
+#> [1] "/tmp/RtmpZQsyyw/CatastRo"
 ```
