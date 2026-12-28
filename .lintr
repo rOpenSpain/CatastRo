@@ -1,6 +1,7 @@
 linters: linters_with_defaults(
-           object_name_linter = NULL,
-           object_length_linter = NULL
-         )
+    object_name_linter = NULL,
+    object_length_linter = NULL,
+    pipe_consistency_linter("|>")
+  )
 encoding: "UTF-8"
 exclusions: list("data-raw")
