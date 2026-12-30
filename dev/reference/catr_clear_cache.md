@@ -59,7 +59,7 @@ Manage the local cache:
 # Don't run this! It modifies your current state
 # \dontrun{
 my_cache <- catr_detect_cache_dir()
-#> ℹ /tmp/RtmpCQ1Zkj/CatastRo
+#> ℹ /tmp/RtmpndiqWb/CatastRo
 
 # Set an example cache
 ex <- file.path(tempdir(), "example", "cache")
@@ -67,13 +67,13 @@ catr_set_cache_dir(ex, verbose = FALSE)
 
 # Restore initial cache
 catr_clear_cache(verbose = TRUE)
-#> ✔ CatastRo cached data deleted: /tmp/RtmpCQ1Zkj/example/cache (0 bytes).
+#> ✔ CatastRo cached data deleted: /tmp/RtmpndiqWb/example/cache (0 bytes).
 
 catr_set_cache_dir(my_cache)
-#> ℹ CatastRo cache directory is /tmp/RtmpCQ1Zkj/CatastRo.
+#> ℹ CatastRo cache directory is /tmp/RtmpndiqWb/CatastRo.
 #> ℹ To reuse this cache directory in future sessions, set `install` to `TRUE`.
 identical(my_cache, catr_detect_cache_dir())
-#> ℹ /tmp/RtmpCQ1Zkj/CatastRo
+#> ℹ /tmp/RtmpndiqWb/CatastRo
 #> [1] TRUE
 # }
 ```
